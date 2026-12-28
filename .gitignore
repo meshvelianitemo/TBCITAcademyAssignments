@@ -1,0 +1,51 @@
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Xcode user-specific files
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.moved-aside
+*.hmap
+
+# Xcode build artifacts
+build/
+DerivedData/
+*.xcarchive
+*.dSYM
+*.dSYM.zip
+*.ipa
+*.app
+*.framework
+
+# Swift Package Manager
+.build/
+.swiftpm/configuration/
+.swiftpm/xcode/package.xcworkspace/
+
+# CocoaPods / Carthage
+Pods/
+Carthage/Build/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*.orig
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.p12
+*.mobileprovision
+Secrets.xcconfig
+
+# IDE-specific
+.idea/
+.vscode/
+
